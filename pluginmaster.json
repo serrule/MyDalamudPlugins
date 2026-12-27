@@ -18,9 +18,9 @@
     "Punchline": "本地自定义修改自己的游戏ID并显示",
     "RepoUrl": "https://github.com/serrule/NameSwap",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/serrule/NameSwap/releases/download/v0.0.0.27/NameSwap-v0.0.0.27.zip",
-    "AssemblyVersion": "0.0.0.27",
-    "DownloadLinkUpdate": "https://github.com/serrule/NameSwap/releases/download/v0.0.0.27/NameSwap-v0.0.0.27.zip",
+    "DownloadLinkInstall": "https://github.com/serrule/NameSwap/releases/download/v0.0.0.29/NameSwap-v0.0.0.29.zip",
+    "AssemblyVersion": "0.0.0.29",
+    "DownloadLinkUpdate": "https://github.com/serrule/NameSwap/releases/download/v0.0.0.29/NameSwap-v0.0.0.29.zip",
     "DownloadLinkTesting": null,
     "TestingAssemblyVersion": null
   }
